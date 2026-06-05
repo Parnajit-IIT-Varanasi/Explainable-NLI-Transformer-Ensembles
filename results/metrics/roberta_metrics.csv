@@ -1,0 +1,2 @@
+eval_loss,eval_accuracy,eval_precision,eval_recall,eval_f1,eval_runtime,eval_samples_per_second,eval_steps_per_second,epoch
+0.41724687814712524,0.8535,0.8534546782025707,0.8535,0.8530711970667494,6.6294,301.688,18.855,2.0
